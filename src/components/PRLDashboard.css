@@ -1,0 +1,34 @@
+.dashboard {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.dashboard h2 {
+  color: #ffc107; /* Yellow for PRL */
+  margin-bottom: 20px;
+}
+
+.search-export {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 15px;
+}
+
+.search-export input {
+  width: 300px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.table th {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #fff8e1;
+}
