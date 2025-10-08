@@ -1,0 +1,26 @@
+.dashboard {
+  background: #f0f8ff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.dashboard h2 {
+  color: #198754; /* Green for PL */
+  margin-bottom: 20px;
+}
+
+.table th {
+  background-color: #198754;
+  color: white;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #e6f4ea;
+}
+
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+}
